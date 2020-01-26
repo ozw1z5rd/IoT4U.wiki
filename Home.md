@@ -13,7 +13,8 @@ You need:
 * Some smart devices with MQTT support
 * a bunch of passive devices ( if you have ) 
 
-I need homebridge because I want to listen all the events from the smart devices
+I need homebridge because I want to listen all the events from the smart devices. Apple's Home application is simply a frontend to complex system. All my devices are under the Homebridge software. Using this solution I'm able to use cheap devices and can build a vendor independent solution.
+I'm using Linux on the RPIs. 
 
 
 https://developer.apple.com/videos/play/wwdc2018/231/
