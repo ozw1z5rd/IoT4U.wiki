@@ -17,4 +17,4 @@ I need homebridge because I want to listen all the events from the smart devices
 I'm using Linux on the RPIs. 
 
 
-https://developer.apple.com/videos/play/wwdc2018/231/
+
